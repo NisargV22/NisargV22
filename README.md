@@ -1,12 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2c5364&height=200&section=header&text=Nisarg%20Vadechiya&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Cybersecurity%20Researcher%20%7C%20SOC%20%26%20AI-Driven%20Threat%20Intel&descAlignY=55&descSize=18" width="100%"/>
+<img src="./banner.svg" width="100%"/>
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=00FF9C&center=true&vCenter=true&width=650&lines=Blue+Teamer+at+heart+%F0%9F%9B%A1%EF%B8%8F;Building+PhishGuard+%F0%9F%9A%80;SOC+Operations+%7C+Threat+Intelligence+%7C+VAPT;Always+learning%2C+always+defending." alt="Typing SVG" />
-</a>
-
-<br/>
+<br/><br/>
 
 <a href="https://www.linkedin.com/in/nisarg-vadechiya/" target="_blank">
   <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
@@ -66,11 +62,11 @@
 ### 🔐 Security Focus Areas
 
 <p align="left">
-  <img src="https://img.shields.io/badge/SOC%20Operations-1a1a2e?style=flat-square&logo=cyberdefenders&logoColor=00FF9C" />
-  <img src="https://img.shields.io/badge/Threat%20Intelligence-1a1a2e?style=flat-square&logo=cyberdefenders&logoColor=00FF9C" />
-  <img src="https://img.shields.io/badge/VAPT-1a1a2e?style=flat-square&logo=cyberdefenders&logoColor=00FF9C" />
-  <img src="https://img.shields.io/badge/Blockchain%20Security-1a1a2e?style=flat-square&logo=cyberdefenders&logoColor=00FF9C" />
-  <img src="https://img.shields.io/badge/AI%20Threat%20Detection-1a1a2e?style=flat-square&logo=cyberdefenders&logoColor=00FF9C" />
+  <img src="https://img.shields.io/badge/SOC%20Operations-1a1a2e?style=flat-square&logoColor=00FF9C" />
+  <img src="https://img.shields.io/badge/Threat%20Intelligence-1a1a2e?style=flat-square&logoColor=00FF9C" />
+  <img src="https://img.shields.io/badge/VAPT-1a1a2e?style=flat-square&logoColor=00FF9C" />
+  <img src="https://img.shields.io/badge/Blockchain%20Security-1a1a2e?style=flat-square&logoColor=00FF9C" />
+  <img src="https://img.shields.io/badge/AI%20Threat%20Detection-1a1a2e?style=flat-square&logoColor=00FF9C" />
 </p>
 
 <br/>
@@ -83,7 +79,7 @@
 </div>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com/?user=NisargV22&theme=radical&hide_border=true" alt="NisargV22 GitHub Streak"/>
+  <img src="https://github-readme-streak-stats-eight.vercel.app/?user=NisargV22&theme=radical&hide_border=true" alt="NisargV22 GitHub Streak"/>
 </div>
 
 <br/>
@@ -93,14 +89,10 @@
 ### 📫 Connect with me
 
 <a href="https://www.linkedin.com/in/nisarg-vadechiya/" target="_blank">
-  <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="30" width="40" />
+  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" />
 </a>
 <a href="mailto:nisargvadechiya@gmail.com">
-  <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/gmail.svg" alt="Email" height="30" width="40" />
+  <img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" />
 </a>
-
-<br/><br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,100:0f2027&height=100&section=footer" width="100%"/>
 
 </div>
