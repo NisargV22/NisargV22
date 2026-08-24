@@ -10,7 +10,7 @@
 <a href="mailto:nisargvadechiya@gmail.com">
   <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
-<a href="https://nisarg-portfolio-zeta.vercel.app/" target="_blank">
+<a href="https://nisarg-v22-portfolio.vercel.app/" target="_blank">
   <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" />
 </a>
 <a href="https://github.com/NisargV22/phishguard" target="_blank">
